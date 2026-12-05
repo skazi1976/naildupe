@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "naildupe": {
+      "type": "http",
+      "url": "https://naildupe.com/mcp"
+    }
+  }
+}
