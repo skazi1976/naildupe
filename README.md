@@ -1,3 +1,5 @@
+<p align="center"><a href="https://naildupe.com"><img src="logo-wide.png" alt="NailDupe" width="520"></a></p>
+
 # NailDupe: nail product search for AI assistants (remote MCP server)
 
 Find nail products on AliExpress from Claude, ChatGPT, Cursor, VS Code, Cline or any MCP client: gel polish by colour, cat eye and magnetic gel, builder gel, chrome powders, rhinestones, stickers, charms, press-on nail sets, lamps and starter kits. Prices come in the shopper's currency, and each listing carries labels for what it needs or cannot prove. It also reads NailDupe's guides: copying a nail design from a photo, the gel starter kit, cat eye and chrome nails, press-on sizing, builder gel vs poly gel, HEMA-free and TPO-free labels.
